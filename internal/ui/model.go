@@ -195,7 +195,7 @@ func (m Model) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 
 func (m Model) View() string {
 	if m.quitting {
-		return m.theme.Accent.Render("\n  // connection closed — see you, hacker.\n\n")
+		return m.theme.Accent.Render("\n  // connection closed — see you.\n\n")
 	}
 
 	if m.tooSmall {
@@ -214,7 +214,7 @@ func (m Model) View() string {
 	b.WriteString("\n")
 
 	// ── Tagline ──
-	tagline := m.theme.Muted.Render("// ssh portfolio • terminal résumé • ctrl+c to exit")
+	tagline := m.theme.Muted.Render("// ssh portfolio • terminal • ctrl+c to exit")
 	b.WriteString(m.theme.Renderer.PlaceHorizontal(m.width, lipgloss.Center, tagline))
 	b.WriteString("\n\n")
 

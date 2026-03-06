@@ -18,8 +18,8 @@ func main() {
 
 	fmt.Printf(`
   ┌──────────────────────────────────────┐
-  │  ssh portfolio — hacker résumé       │
-  │  ssh -p %d localhost              │
+  │  ssh portfolio                       │
+  │  ssh -p %d localhost                 │
   └──────────────────────────────────────┘
 `, cfg.Port)
 
